@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 13px;
+  line-height: 16px;
+  color: #000000;
+  background-color: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: normal;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+}
+
+/* Lamoda-style button */
+@layer components {
+  .btn-lamoda {
+    @apply px-4 py-2 text-sm font-normal border border-black rounded-sm bg-transparent text-black transition-colors;
+    @apply hover:bg-black hover:text-white;
+  }
+  
+  .btn-lamoda-primary {
+    @apply px-4 py-2 text-sm font-normal border border-black rounded-sm bg-black text-white transition-colors;
+    @apply hover:bg-gray-800;
+  }
+  
+  .card-lamoda {
+    @apply bg-white border border-gray-200 rounded-sm;
+    @apply transition-all hover:shadow-md;
+  }
+}
+
